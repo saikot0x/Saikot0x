@@ -21,8 +21,6 @@ Institute. I build my foundation through hands-on labs — packet analysis,
 network scanning, Linux practice and small tools — with a path from
 networking into cybersecurity.
 
-Founder of **BREAK THE LOGIC**, a Discord community for cybersecurity,
-ethical hacking, CTF and knowledge sharing.
 
 ## Skills
 
@@ -76,7 +74,7 @@ ethical hacking, CTF and knowledge sharing.
 ## Currently
 
 - Learning: TryHackMe, CTF, network security
-- Building: cyber-news-bot and the BREAK THE LOGIC community
+- Building: cyber-news-bot
 - Goal: start in networking, grow into a cybersecurity professional
 
 ---
