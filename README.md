@@ -11,6 +11,7 @@ Open to internships and entry-level networking / IT support roles.</p>
   <a href="https://saikot0x.github.io/md-saikot-mia/"><img src="https://img.shields.io/badge/Portfolio-2F81F7?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/saikot0x"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://discord.gg/UKMFUz9W7p"><img src="https://img.shields.io/badge/Discord-BREAK_THE_LOGIC-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://tryhackme.com/p/saikot0x"><img src="https://img.shields.io/badge/TryHackMe-Top_4%25-212C42?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>
   <img src="https://komarev.com/ghpvc/?username=saikot0x&style=flat-square&color=2F81F7" alt="Profile views" />
 </p>
 
